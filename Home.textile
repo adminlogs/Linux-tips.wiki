@@ -23,7 +23,7 @@ unused devices: <none>
 [root@public ~]# 
 </code></pre>
 create
-<pre><code>[root@public ~]# pvcreate /dev/md0 
+<pre>[root@public ~]# pvcreate /dev/md0 
   Physical volume "/dev/md0" successfully created.
 [root@public ~]# pvdisplay /dev/md0
   "/dev/md0" is a new physical volume of "15.98 GiB"
@@ -86,4 +86,4 @@ create
   Block device           253:2
    
 [root@public ~]# 
-</code></pre>
+</pre>
