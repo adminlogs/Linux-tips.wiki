@@ -22,7 +22,7 @@ md0 : active raid5 sdd[3] sdc[1] sdb[0]
 unused devices: <none>
 [root@public ~]# 
 </code></pre>
-> create
+> create LVM logical volume on the previous created raid 5 disk.
 <pre>[root@public ~]# pvcreate /dev/md0 
   Physical volume "/dev/md0" successfully created.
 [root@public ~]# pvdisplay /dev/md0
